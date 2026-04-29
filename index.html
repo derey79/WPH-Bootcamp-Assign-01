@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Challenge-1 Simple Landing Page with Html and CSS</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- Code Here -->
+    <header class="header">
+      <!--<h1 class="header_logo">
+        <a href="#home"><span>R</span>esto.</a>
+      </h1>-->
+      <h1 class="header_logo"><span>R</span>esto.</h1>
+      <ul class="header_menu">
+        <li class="menu-items"><a href="#home">Home</a></li>
+        <li class="menu-items"><a href="#menus">Menu</a></li>
+        <li class="menu-items"><a href="#services">Services</a></li>
+        <li class="menu-items"><a href="#contact">Contact</a></li>
+      </ul>
+    </header>
+
+    <main>
+      <!-- home -->
+      <section id="home" class="section-home section-menu">
+        <div class="section-home__content">
+          <h1 class="section-home__title">
+            Welcome to Resto., Where Flavour meet Passion.
+          </h1>
+          <div class="section-home__button">
+            <button aria-label="Contact Resto restaurant for reservations">
+              <!-- Contact Us -->
+            </button>
+          </div>
+        </div>
+        <img class="section-home_image" src="./assets/Food-Plate.png" alt="" />
+      </section>
+      <!-- menu -->
+      <section id="menus" class="section-menus section-menu">
+        <h2 class="section-title">Our <span>Menu</span></h2>
+        <p class="section_desc">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa,
+          perferendis!
+        </p>
+        <div class="section-menus__cards">
+          <!-- card -->
+          <div class="section-menus__card">
+            <img
+              class="section-menus__card-image"
+              src="/assets/Food-Plate.png"
+              alt="pasta"
+            />
+            <h3 class="section-menu__card-title">Roasted Chicken</h3>
+            <p>
+              ⅓ lb of freshly ground chuck topped with garlicky crimini
+              mushrooms and lemon chèvre
+            </p>
+            <div class="section-menus__card-footer">
+              <h2 class="section-menus__card-price">45K</h2>
+            </div>
+          </div>
+
+          <!-- card -->
+          <div class="section-menus__card">
+            <img
+              class="section-menus__card-image"
+              src="/assets/Food-Plate.png"
+              alt="pasta"
+            />
+            <h3 class="section-menu__card-title">Chicken Sandwich</h3>
+            <p>
+              Confit chicken breast topped with crisp lettuce and tomato, and
+              finished with house-made honey mustard
+            </p>
+            <div class="section-menus__card-footer">
+              <h2 class="section-menus__card-price">45K</h2>
+            </div>
+          </div>
+          <!-- card -->
+          <div class="section-menus__card">
+            <img
+              class="section-menus__card-image"
+              src="/assets/Food-Plate.png"
+              alt="pasta"
+            />
+            <h3 class="section-menu__card-title">Veggie Burger</h3>
+            <p>
+              Our house-made veggie burger is made of black beans, walnuts, and
+              beets. It’s topped with herbed goat cheese and sauteed yellow
+              onion.
+            </p>
+            <div class="section-menus__card-footer">
+              <h2 class="section-menus__card-price">45K</h2>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- service -->
+      <section id="services" class="section-services section-menu">
+        <h1 class="section-title">Our Services</h1>
+        <p class="section-desc">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis
+          accusantium doloremque officiis nisi dolores delectus expedita
+          consequuntur beatae provident voluptas.
+        </p>
+        <div class="section-services__cards">
+          <!--  -->
+          <div class="section-services__card">
+            <div class="section-services__card-icon">
+              <img src="/assets/cutlery.png" alt="dine in" />
+            </div>
+            <h3 class="section-services__card-title">Dine In</h3>
+            <p>
+              At our restaurant, dine-in service is more than just a meal; it’s
+              an invitation to relax and recharge. We’ve designed a
+              <strong>cozy atmosphere</strong> featuring warm, ambient lighting,
+              comfortable seating, and a calm acoustic backdrop that makes you
+              feel right at home the moment you walk through the door.
+            </p>
+          </div>
+          <!--  -->
+          <div class="section-services__card">
+            <div class="section-services__card-icon">
+              <img src="/assets/fast-delivery.png" alt="dine in" />
+            </div>
+            <h3 class="section-services__card-title">Takeaway & Delivery</h3>
+            <p>
+              We’ve streamlined our process to ensure
+              <strong>fast delivery</strong> directly to your door. The moment
+              your order is placed, our chefs get to work, ensuring your meal is
+              prepared to order—never pre-made or sitting under a lamp
+            </p>
+          </div>
+          <!--  -->
+        </div>
+      </section>
+
+      <!-- contact -->
+      <section id="contact" class="section-contact section-menu">
+        <h1 class="section-title">How to Reach Us</h1>
+
+        <p class="section-contact_desc">"Get in Touch" or "Book a Table"</p>
+        <div class="section-contact_wrapper">
+          <div class="section-contact_cards">
+            <!--  -->
+            <p class="section-contact_info">
+              <span>Opening Hours:</span> <br /><br />Mon-Fri 11am-10pm |
+              Sat-Sun 10am-11pm
+            </p>
+            <!--  -->
+          </div>
+
+          <div class="section-contact_cards">
+            <!--  -->
+            <p class="section-contact_info">
+              <span>Contact Info:</span> <br /><br />📍 Jl. Raya 123, Jakarta
+              Selatan <br />📞 (021) 123-4567 <br />✉️
+              hello@resto-restaurant.com
+            </p>
+            <!--  -->
+          </div>
+        </div>
+      </section>
+      <!--  -->
+    </main>
+    <!-- footer -->
+    <footer class="footer">
+      <h2 class="footer_title"><span>R</span>esto.</h2>
+      <ul class="footer_menus">
+        <li class="footer_menus-menu">
+          <a href="#home">Home</a>
+        </li>
+        <li class="footer_menus-menu">
+          <a href="#menus">Menu</a>
+        </li>
+        <li class="footer_menus-menu">
+          <a href="#services">Services</a>
+        </li>
+        <li class="footer_menus-menu">
+          <a href="#contact">Contact</a>
+        </li>
+      </ul>
+      <div class="footer_devider">
+        <p class="footer_copy">&copy; 2026 <span>R</span>esto.</p>
+      </div>
+    </footer>
+    <!-- End Code Here -->
+  </body>
+</html>
